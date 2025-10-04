@@ -95,7 +95,7 @@ module.exports = {
   devServer: {
     proxy: {
       "/api": {
-        target:  process.env.API_URL || "https://ahj-homeworks-12-1-qo14.onrender.com", 
+        target:  process.env.API_URL || "https://WebWorkers_ServiceWorkers-qo14.onrender.com", 
         changeOrigin: true,
       },
     },
